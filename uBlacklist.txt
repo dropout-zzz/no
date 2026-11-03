@@ -13,4 +13,8 @@
 *://*.bunpro.jp/*
 *://*.sigure.tw/*
 *://*.jpf.go.jp/*
+*://*.neoapo.com/*
 *://*.gamer.com.tw/*
+https://dictionary.cambridge.org/us/dictionary/japanese-english/*
+*://*.mazii.net/*
+*://ja.wiktionary.org/wiki/*
