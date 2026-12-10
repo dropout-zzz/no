@@ -18,3 +18,5 @@
 https://dictionary.cambridge.org/us/dictionary/japanese-english/*
 *://*.mazii.net/*
 *://ja.wiktionary.org/wiki/*
+*://*.jlptmatome.com/*
+*://*.cambridge.org/ja/dictionary/japanese-english/*
