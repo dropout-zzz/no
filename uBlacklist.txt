@@ -20,3 +20,8 @@ https://dictionary.cambridge.org/us/dictionary/japanese-english/*
 *://ja.wiktionary.org/wiki/*
 *://*.jlptmatome.com/*
 *://*.cambridge.org/ja/dictionary/japanese-english/*
+*://*.yomujp.com/*
+*://*.japafly-japanesiable.jp/*
+*://*.tufs.ac.jp/*
+*://*.csdn.net/*
+*://*.alipay.com/*
